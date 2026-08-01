@@ -13,3 +13,20 @@ print("A variância é:", resultado_variancia)
 
 resultado_desvio_padrao = minhastats.desvio_padrao(numeros)
 print("O desvio padrão é:", resultado)
+
+
+from minhastats import mediana, quartis
+numeros = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+print("media:", (dados))
+print("mediana:", (dados))
+print("amplitude:", (dados))
+print("variancia:", (dados))
+print("desvio_padrao:",  (dados))
+print("quartis:",  (dados))
+print("coeficiente_variacao:", (dados))
+
+x = [1, 2, 3, 4, 5]
+y = [2, 4, 6, 8, 10]
+
+print("covariancia:", (x, y))
+print("correlacao_pearson:", (x, y))
